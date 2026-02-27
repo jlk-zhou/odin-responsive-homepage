@@ -1,0 +1,71 @@
+@font-face {
+  font-family: "DM serif text";
+  src:
+    url(../font/dm-serif-text/DMSerifText-Regular.woff2) format("woff2"),
+    url(../font/dm-serif-text/DMSerifText-Regular.woff) format("woff");
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "DM serif text";
+  src:
+    url(../font/dm-serif-text/DMSerifText-Italic.woff2) format("woff2"),
+    url(../font/dm-serif-text/DMSerifText-Italic.woff) format("woff");
+  font-weight: 600;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Newsreader";
+  src:
+    url(../font/newsreader/Newsreader16pt-Regular.woff2) format("woff2"),
+    url(../font/newsreader/Newsreader16pt-Regular.woff) format("woff");
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Newsreader";
+  src:
+    url(../font/newsreader/Newsreader16pt-Italic.woff2) format("woff2"),
+    url(../font/newsreader/Newsreader16pt-Italic.woff) format("woff");
+  font-weight: 600;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Cormorant";
+  src:
+    url(../font/cormorant/Cormorant-Light.woff2) format("woff2"),
+    url(../font/cormorant/Cormorant-Light.woff) format("woff");
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Cormorant";
+  src:
+    url(../font/cormorant/Cormorant-LightItalic.woff2) format("woff2"),
+    url(../font/cormorant/Cormorant-LightItalic.woff) format("woff");
+  font-weight: 600;
+  font-style: italic;
+}
+
+@font-face {
+  font-family: "Roboto";
+  src:
+    url(../font/roboto/Roboto-Regular.woff2) format("woff2"),
+    url(../font/roboto/Roboto-Regular.woff) format("woff");
+  font-weight: 600;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Roboto";
+  src:
+    url(../font/roboto/Roboto-Italic.woff2) format("woff2"),
+    url(../font/roboto/Roboto-Italic.woff) format("woff");
+  font-weight: 600;
+  font-style: italic;
+}
