@@ -14,7 +14,8 @@
 
 .profile.beginning h1 {
   position: absolute; 
-  bottom: 0em; 
+  bottom: 0.8em;
+  margin: 0em 1em; 
   font-size: clamp(3em, 2em + 8vw, 7em); 
   color: white; 
   text-align: center;
