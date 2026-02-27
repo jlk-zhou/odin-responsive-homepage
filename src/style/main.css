@@ -14,6 +14,10 @@
   display: flex;
   flex-direction: column;
   justify-content: start;
+  background-color: transparent; 
+  border: none; 
+  box-shadow: 2px 3px 8px 3px rgb(196, 196, 196); 
+  padding: 0px; 
   height: clamp(28.125em, calc(20.982em + 35.714vw), 34.375em);
 }
 
