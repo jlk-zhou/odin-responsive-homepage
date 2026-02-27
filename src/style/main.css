@@ -1,13 +1,12 @@
 .my-work {
   text-align: center;
-  font-size: clamp(2.5em, 1.5em + 7vw, 6.5em);
 }
 
 .portfolio {
   display: flex;
   flex-direction: column;
-  gap: 4em;
-  margin: 2.5em;
+  gap: 4em; 
+  margin: 5px; 
 }
 
 .project-card {
@@ -37,13 +36,11 @@
   bottom: 0px;
   right: 0px;
   color: white;
-  font-size: 0.7em;
 }
 
 .card-headline {
   display: flex; 
   justify-content: space-between;
-  margin: 0em 2em; 
 }
 
 .links {
@@ -60,5 +57,4 @@
 
 .card-body p {
   margin: 0px; 
-  font-size: 1.3em; 
 }

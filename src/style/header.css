@@ -11,43 +11,37 @@ header {
 }
 
 .profile.beginning img {
-  margin: 1.5em;
   object-fit: contain;
-  width: calc(100% - 3em);
+  width: 100%;
 }
 
 .profile.beginning h1 {
   position: absolute;
   bottom: 0.8em;
   margin: 0em 1em;
-  font-size: clamp(3em, 2em + 8vw, 7em);
   color: white;
   text-align: center;
 }
 
 .profile.beginning a {
   position: absolute;
-  bottom: 2.3em;
-  right: 2.3em;
-  font-size: 0.7em;
+  bottom: 0;
+  right: 0;
   color: white;
 }
 
 h2.about-title {
   text-align: center;
-  font-size: clamp(2.5em, 1.5em + 7vw, 6.5em);
 }
 
 p.about-text {
-  margin: 1.5em;
-  font-size: 1.5em;
+  margin: 1em; 
 }
 
 .social-media {
   display: flex;
   justify-content: center;
   gap: 40px;
-  margin-bottom: 10em;
 }
 
 .social-media img {

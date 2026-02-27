@@ -5,12 +5,10 @@ footer {
 
 .contact-me {
   text-align: center; 
-  font-size: clamp(2.5em, 1.5em + 7vw, 6.5em);
   color: white; 
 }
 
 .contact-info {
-  margin: 0em 2em; 
   color: white; 
 }
 
@@ -39,12 +37,12 @@ footer {
   width: 100%; 
   object-fit: cover; 
   position: relative; 
-  bottom: -20px; 
+  bottom: -15px; 
 }
 
 .img.profile.end a {
   position: absolute; 
   color: white; 
   right: 0px; 
-  bottom: -15px; 
+  bottom: -5px; 
 }
