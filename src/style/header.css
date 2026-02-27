@@ -1,51 +1,68 @@
+header {
+  position: relative;
+  overflow: hidden; 
+}
+
 .profile.beginning {
-  background-color: purple;
-  display: flex; 
-  flex-direction: column; 
+  display: flex;
+  flex-direction: column;
   align-items: center;
-  position: relative; 
+  position: relative;
 }
 
 .profile.beginning img {
   margin: 1.5em;
   object-fit: contain;
-  width: calc(100% - 3em); 
+  width: calc(100% - 3em);
 }
 
 .profile.beginning h1 {
-  position: absolute; 
+  position: absolute;
   bottom: 0.8em;
-  margin: 0em 1em; 
-  font-size: clamp(3em, 2em + 8vw, 7em); 
-  color: white; 
+  margin: 0em 1em;
+  font-size: clamp(3em, 2em + 8vw, 7em);
+  color: white;
   text-align: center;
 }
 
 .profile.beginning a {
-  position: absolute; 
-  bottom: 2.3em; 
-  right: 2.3em; 
-  font-size: 0.7em; 
-  color: white; 
+  position: absolute;
+  bottom: 2.3em;
+  right: 2.3em;
+  font-size: 0.7em;
+  color: white;
 }
 
 h2.about-title {
-  text-align: center; 
-  font-size: clamp(2.5em, 1.5em + 7vw, 6.5em); 
+  text-align: center;
+  font-size: clamp(2.5em, 1.5em + 7vw, 6.5em);
 }
 
 p.about-text {
-  margin: 1.5em; 
-  font-size: 1.5em; 
+  margin: 1.5em;
+  font-size: 1.5em;
 }
 
 .social-media {
-  display: flex; 
+  display: flex;
   justify-content: center;
-  gap: 40px; 
-  margin-bottom: 10em; 
+  gap: 40px;
+  margin-bottom: 10em;
 }
 
 .social-media img {
-  width: 70px; 
+  width: 70px;
+}
+
+.header-bg {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  right: 0;
+  left: 0;
+  width: 100%;
+  height: 100vw;
+  background-image: linear-gradient(#082c5a, #313a84);
+  transform: skewY(-10deg); 
+  transform-origin: top left; 
 }
