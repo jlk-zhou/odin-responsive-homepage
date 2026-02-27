@@ -1,0 +1,50 @@
+footer {
+  background-color: purple; 
+  padding-top: 1em; 
+}
+
+.contact-me {
+  text-align: center; 
+  font-size: clamp(2.5em, 1.5em + 7vw, 6.5em);
+  color: white; 
+}
+
+.contact-info {
+  margin: 0em 2em; 
+  color: white; 
+}
+
+.tel,
+.email {
+  display: flex; 
+  gap: 10px; 
+}
+
+.tel svg,
+.email svg {
+  width: 30px; 
+  filter: invert(); 
+}
+
+.social-media.end {
+  filter: invert(); 
+}
+
+.img.profile.end {
+  position: relative; 
+  height: min-content; 
+}
+
+.img.profile.end img {
+  width: 100%; 
+  object-fit: cover; 
+  position: relative; 
+  bottom: -20px; 
+}
+
+.img.profile.end a {
+  position: absolute; 
+  color: white; 
+  right: 0px; 
+  bottom: -15px; 
+}

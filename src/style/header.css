@@ -7,9 +7,9 @@
 }
 
 .profile.beginning img {
-  margin: 2em;
+  margin: 1.5em;
   object-fit: contain;
-  width: calc(100% - 5em); 
+  width: calc(100% - 3em); 
 }
 
 .profile.beginning h1 {
