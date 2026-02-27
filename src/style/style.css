@@ -19,6 +19,9 @@ html {
 body {
   font-family: "Cormorant", serif;
   font-weight: 400;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(4em, calc(3em + 5vw), 9em);
 }
 
 h1,
@@ -39,7 +42,7 @@ code {
 /* Typography Sizes */
 h1,
 .cg-h1 {
-  font-size: clamp(2.7rem, calc(1.89rem + 4.05vw), 6.75rem);
+  font-size: clamp(3rem, calc(2.1rem + 4.5vw), 7.5rem);
 }
 
 h2,
@@ -54,12 +57,12 @@ h3,
 
 h4,
 .cg-h4 {
-  font-size: clamp(1.95rem, calc(1.365rem + 2.925vw), 4.88rem);
+  font-size: clamp(1.65rem, calc(1.155rem + 2.475vw), 4.13rem);
 }
 
 h5,
 .cg-h5 {
-  font-size: clamp(1.8rem, calc(1.26rem + 2.7vw), 4.5rem);
+  font-size: clamp(1.65rem, calc(1.155rem + 2.475vw), 4.13rem);
 }
 
 h6,
@@ -86,4 +89,11 @@ a {
 code,
 .cg-code {
   font-size: clamp(1.31rem, calc(0.919rem + 1.969vw), 3.28rem);
+}
+
+/* Global margin */
+header > *,
+main,
+footer > * {
+  margin: clamp(1em, calc(0.8em + 1vw), 2em);
 }
