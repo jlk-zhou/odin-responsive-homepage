@@ -5,11 +5,12 @@
 .portfolio {
   display: flex;
   flex-direction: column;
-  gap: 4em;
-  margin: 5px;
+  gap: 2em;
+  margin: 0 auto;
 }
 
 .project-card {
+  flex-grow: 1;
   display: flex;
   flex-direction: column;
   justify-content: start;
@@ -72,4 +73,26 @@
 
 .card-body p {
   margin: 0px;
+}
+
+@media (min-width: 768px) {
+  .my-work {
+    text-align: left;
+  }
+
+  .portfolio {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 1024px) {
+  .my-work {
+    text-align: left;
+  }
+
+  .portfolio {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
 }
