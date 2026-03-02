@@ -5,8 +5,8 @@
 .portfolio {
   display: flex;
   flex-direction: column;
-  gap: 2em;
-  margin: 0 auto; 
+  gap: clamp(64px, calc(18.183px + 14.318vw), 128px);
+  margin: 0 auto;
 }
 
 .project-card {
@@ -21,12 +21,12 @@
 }
 
 .project-card > * {
-  margin: clamp(1em, calc(0.4em + 3vw), 4em);
+  margin: clamp(20px, calc(-0.045px + 6.264vw), 48px);
 }
 
 .img.project {
   position: relative;
-  height: clamp(14em, calc(12.8em + 6vw), 20em);
+  height: clamp(190px, calc(39.664px + 46.98vw), 400px);
   margin: 0;
 }
 
@@ -52,7 +52,6 @@
 .card-headline {
   display: flex;
   justify-content: space-between;
-  gap: 10px;
 }
 
 .card-headline h3 {
@@ -61,14 +60,14 @@
 
 .links {
   display: flex;
-  gap: clamp(0.625em, calc(0.125em + 2.5vw), 3.125em);
+  gap: clamp(16px, calc(4.546px + 3.579vw), 32px);
   justify-content: center;
   align-items: center;
 }
 
 .links img,
 .links svg {
-  width: clamp(1.5em, calc(0.75em + 3.75vw), 5.25em);
+  width: clamp(24px, calc(6.819px + 5.369vw), 48px);
 }
 
 .card-body p {
@@ -83,6 +82,20 @@
   .portfolio {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
+    gap: clamp(30px, calc(-0.118px + 3.922vw), 40px); 
+  }
+
+  .card-body {
+    margin: clamp(30px, calc(-0.118px + 3.922vw), 40px);
+  }
+
+  .card-headline .links {
+    gap: clamp(8px, calc(-10.071px + 2.353vw), 14px); 
+  }
+
+  .card-headline .links img, 
+  .card-headline .links svg {
+    width: clamp(40px, calc(3.859px + 4.706vw), 52px);
   }
 }
 
@@ -96,8 +109,8 @@
     grid-template-columns: repeat(3, 1fr);
   }
 
-  .card-headline .links img, 
+  .card-headline .links img,
   .card-headline .links svg {
-    width: 30px; 
+    width: 30px;
   }
 }

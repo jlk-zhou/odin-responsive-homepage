@@ -1,7 +1,7 @@
 footer {
-    background-image: linear-gradient(#082c5a, #313a84);
-  padding-top: 1em;
-  box-shadow: 0px -3px 5px 2px rgb(188, 188, 188); 
+  background-image: linear-gradient(#082c5a, #313a84);
+  padding-top: clamp(16px, calc(4.546px + 3.579vw), 32px);
+  box-shadow: 0px -3px 5px 2px rgb(188, 188, 188);
 }
 
 .contact-me {
@@ -16,7 +16,7 @@ footer {
 .tel,
 .email {
   display: flex;
-  gap: clamp(0.625em, calc(0.25em + 1.875vw), 2.5em);
+  gap: clamp(10px, calc(2.841px + 2.237vw), 20px);
 }
 
 .tel svg,
@@ -40,7 +40,7 @@ footer {
   object-fit: cover;
   position: relative;
   bottom: -3vw;
-  box-shadow: 0px -1px 9px 0px rgb(20, 20, 20); 
+  box-shadow: 0px -1px 9px 0px rgb(20, 20, 20);
 }
 
 .img.profile.end a {
@@ -52,24 +52,29 @@ footer {
 
 @media (min-width: 768px) {
   footer > * {
-    margin: 0; 
+    margin: 0;
   }
 
   footer {
-    padding: 20px; 
-    display: flex; 
-    gap: 20px; 
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+  }
+
+  .social-media.end {
+    margin: 20px; 
+    justify-content: start; 
   }
 
   .img.profile.end {
-    width: clamp(400px, calc(133.333px + 34.722vw), 800px);
+    width: 610px;
   }
 
   .img.profile.end img {
-    bottom: 0px; 
+    bottom: 0px;
   }
 
   .img.profile.end a {
-    bottom: 0px; 
+    bottom: 0px;
   }
 }

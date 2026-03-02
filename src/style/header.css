@@ -43,7 +43,7 @@ h2.about-title {
 .social-media {
   display: flex;
   justify-content: center;
-  gap: clamp(1em, calc(0.4em + 3vw), 4em);
+  gap: clamp(24px, calc(6.819px + 5.369vw), 48px);
 }
 
 .social-media img {
@@ -88,7 +88,7 @@ h2.about-title {
 
   .profile.beginning {
     position: relative;
-    max-width: 300px;
+    width: clamp(350px, calc(-101.765px + 58.824vw), 500px);
     float: left;
     margin-top: calc(var(--lift-image) * -1);
     margin-left: calc(var(--pull-image) * -1);
@@ -97,11 +97,11 @@ h2.about-title {
 
   .my-name.tablet {
     display: block;
+    white-space: nowrap;
     color: white;
     font-size: 5em;
     margin: 0;
-    margin-top: calc(var(--lift-image) * -1);
-    transform: translateX(-40px);
+    transform: translateX(-80px);
   }
 
   .my-name.phone.pc {
@@ -115,7 +115,7 @@ h2.about-title {
   }
 
   .about-text {
-    font-size: 1.5em;
+    font-size: 1.2em;
   }
 
   .social-media {
@@ -123,7 +123,7 @@ h2.about-title {
   }
 
   .header-bg {
-    height: 60vw;
+    height: clamp(590px, calc(47.882px + 70.588vw), 770px);
   }
 }
 
@@ -139,7 +139,7 @@ h2.about-title {
   }
 
   .my-name.phone.pc {
-    display: block; 
+    display: block;
   }
 
   .my-name.tablet {
@@ -153,8 +153,8 @@ h2.about-title {
     margin-top: 80px;
     margin-right: 30px;
     width: 200px;
-    transform: scale(2); 
-    z-index: 1; 
+    transform: scale(2);
+    z-index: 1;
   }
 
   .profile.beginning img {
@@ -167,11 +167,11 @@ h2.about-title {
 
   .about {
     all: unset;
-    padding: 0px 30px 30px 60px; 
+    padding: 0px 30px 30px 60px;
     height: min-content;
     background-color: white;
     box-shadow: 3px 0px 7px 0px rgb(40, 40, 40);
-    transform: translateY(30px) translateX(40px); 
+    transform: translateY(30px) translateX(40px);
   }
 
   .about-text {
@@ -179,6 +179,6 @@ h2.about-title {
   }
 
   .header-bg {
-    height: 50vw; 
+    height: 50vw;
   }
 }
