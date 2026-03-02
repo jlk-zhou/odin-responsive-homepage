@@ -56,22 +56,27 @@ footer {
   }
 
   footer {
-    padding: 20px;
+    padding: clamp(44px, calc(-13.333px + 7.465vw), 130px);
+    padding-top: clamp(44px, calc(13.333px + 3.993vw), 90px);
+    padding-bottom: clamp(44px, calc(13.333px + 3.993vw), 90px);
     display: flex;
     gap: 20px;
   }
 
   .social-media.end {
-    margin: 20px; 
-    justify-content: start; 
+    margin: 20px;
+    justify-content: start;
   }
 
   .img.profile.end {
-    width: 610px;
+    width: clamp(530px, calc(216.667px + 40.799vw), 1000px); 
+    height: clamp(480px, calc(333.333px + 19.097vw), 700px); 
   }
 
   .img.profile.end img {
+    height: 100%; 
     bottom: 0px;
+    object-fit: cover; 
   }
 
   .img.profile.end a {

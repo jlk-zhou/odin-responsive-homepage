@@ -74,7 +74,7 @@
   margin: 0px;
 }
 
-@media (min-width: 768px) {
+@media (min-width: 768px) and (max-width: 1023px) {
   .my-work {
     text-align: left;
   }
@@ -82,7 +82,7 @@
   .portfolio {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
-    gap: clamp(30px, calc(-0.118px + 3.922vw), 40px); 
+    gap: clamp(30px, calc(-0.118px + 3.922vw), 40px);
   }
 
   .card-body {
@@ -90,10 +90,10 @@
   }
 
   .card-headline .links {
-    gap: clamp(8px, calc(-10.071px + 2.353vw), 14px); 
+    gap: clamp(8px, calc(-10.071px + 2.353vw), 14px);
   }
 
-  .card-headline .links img, 
+  .card-headline .links img,
   .card-headline .links svg {
     width: clamp(40px, calc(3.859px + 4.706vw), 52px);
   }
@@ -107,10 +107,23 @@
   .portfolio {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
+    gap: clamp(40px, calc(17.143px + 2.232vw), 60px);
+  }
+
+  .img.project {
+    height: clamp(260px, calc(-14.286px + 26.786vw), 500px);
+  }
+
+  .card-headline {
+    gap: 10px;
   }
 
   .card-headline .links img,
   .card-headline .links svg {
-    width: 30px;
+    width: clamp(30px, calc(7.143px + 2.232vw), 50px);
+  }
+
+  .card-body {
+    margin: clamp(25px, calc(7.857px + 1.674vw), 40px);
   }
 }

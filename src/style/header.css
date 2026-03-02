@@ -66,7 +66,7 @@ h2.about-title {
   z-index: -1;
 }
 
-@media (min-width: 768px) {
+@media (min-width: 768px) and (max-width: 1023px) {
   header > * {
     margin: 0;
   }
@@ -129,11 +129,17 @@ h2.about-title {
 
 @media (min-width: 1024px) {
   header {
-    all: unset;
+    box-sizing: border-box;
   }
 
   header .content-wrapper {
-    margin: 40px;
+    --normal-padding: clamp(65px, calc(-9.286px + 7.254vw), 130px);
+    --extended-padding: clamp(100px, calc(-14.286px + 11.161vw), 200px);
+    margin: 0px;
+    padding-right: var(--normal-padding);
+    padding-bottom: var(--normal-padding);
+    padding-top: var(--extended-padding);
+    padding-left: var(--extended-padding);
     display: grid;
     grid-template-columns: min-content 1fr;
   }
@@ -147,38 +153,34 @@ h2.about-title {
   }
 
   .profile.beginning {
-    all: unset;
-    margin: 0px;
-    margin-left: 50px;
-    margin-top: 80px;
-    margin-right: 30px;
-    width: 200px;
-    transform: scale(2);
+    /* margin: 170px 30px 0px 60px; */
+    width: clamp(350px, calc(121.429px + 22.321vw), 550px);
+    transform: scale(1.2);
     z-index: 1;
   }
 
-  .profile.beginning img {
-    width: 100%;
+  .profile.beginning a {
+    font-size: 12px;
+  }
+
+  .social-media {
+    margin-top: clamp(0px, calc(-68.571px + 6.696vw), 60px);; 
+    gap: clamp(40px, calc(0px + 3.906vw), 75px);
   }
 
   .social-media img {
-    width: 40px;
+    width: clamp(40px, calc(0px + 3.906vw), 75px);
   }
 
   .about {
-    all: unset;
-    padding: 0px 30px 30px 60px;
+    padding: clamp(30px, calc(-4.286px + 3.348vw), 60px);
+    padding-left: clamp(60px, calc(2.857px + 5.58vw), 110px);
     height: min-content;
     background-color: white;
     box-shadow: 3px 0px 7px 0px rgb(40, 40, 40);
-    transform: translateY(30px) translateX(40px);
-  }
-
-  .about-text {
-    font-size: 1em;
   }
 
   .header-bg {
-    height: 50vw;
+    height: 30vw;
   }
 }

@@ -98,7 +98,7 @@ footer > * {
   margin: clamp(1em, calc(0.8em + 1vw), 2em);
 }
 
-@media (min-width: 768px) {
+@media (min-width: 768px) and (max-width: 1023px) {
   /* Typography Sizes */
   h1,
   .cg-h1 {
@@ -153,5 +153,63 @@ footer > * {
 
   main {
     margin: 50px;
+  }
+}
+
+@media (min-width: 1024px) {
+  /* Typography Sizes */
+  h1,
+  .cg-h1 {
+    font-size: clamp(3.75rem, calc(1.607rem + 3.348vw), 5.63rem);
+  }
+
+  h2,
+  .cg-h2 {
+    font-size: clamp(1.88rem, calc(0.589rem + 2.009vw), 3rem);
+  }
+
+  h3,
+  .cg-h3 {
+    font-size: clamp(1.75rem, calc(0.55rem + 1.875vw), 2.8rem);
+  }
+
+  h4,
+  .cg-h4 {
+    font-size: clamp(1.63rem, calc(0.511rem + 1.741vw), 2.6rem);
+  }
+
+  h5,
+  .cg-h5 {
+    font-size: clamp(1.5rem, calc(0.471rem + 1.607vw), 2.4rem);
+  }
+
+  h6,
+  .cg-h6 {
+    font-size: clamp(1.38rem, calc(0.432rem + 1.473vw), 2.2rem);
+  }
+
+  body,
+  .cg-base {
+    font-size: clamp(1.25rem, calc(0.393rem + 1.339vw), 2rem);
+  }
+
+  small,
+  .cg-small {
+    font-size: clamp(1.09rem, calc(0.344rem + 1.172vw), 1.75rem);
+  }
+
+  .tiny,
+  .cg-tiny,
+  a {
+    font-size: clamp(0.94rem, calc(0.295rem + 1.004vw), 1.5rem);
+  }
+
+  code,
+  .cg-code {
+    font-size: clamp(1.09rem, calc(0.344rem + 1.172vw), 1.75rem);
+  }
+
+  main {
+    margin: clamp(65px, calc(-9.286px + 7.254vw), 130px);
   }
 }
