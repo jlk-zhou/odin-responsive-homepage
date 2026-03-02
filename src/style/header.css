@@ -17,8 +17,8 @@ header {
   box-shadow: 0px 0px 3px 2px rgb(29, 29, 29);
 }
 
-.my-name.tablet.pc {
-  display: none; 
+.my-name.tablet {
+  display: none;
 }
 
 .profile.beginning h1 {
@@ -72,8 +72,8 @@ h2.about-title {
   }
 
   header {
-    box-sizing: border-box; 
-    width: 100vw; 
+    box-sizing: border-box;
+    width: 100vw;
     position: relative;
     --lift-image: 10px;
     --pull-image: 30px;
@@ -92,19 +92,19 @@ h2.about-title {
     float: left;
     margin-top: calc(var(--lift-image) * -1);
     margin-left: calc(var(--pull-image) * -1);
-    margin-right: 30px; 
+    margin-right: 30px;
   }
 
-  .my-name.tablet.pc {
-    display: block; 
+  .my-name.tablet {
+    display: block;
     color: white;
     font-size: 5em;
-    margin: 0; 
+    margin: 0;
     margin-top: calc(var(--lift-image) * -1);
     transform: translateX(-40px);
   }
 
-  .my-name.phone {
+  .my-name.phone.pc {
     display: none;
   }
 
@@ -119,10 +119,66 @@ h2.about-title {
   }
 
   .social-media {
-    justify-content: end; 
+    justify-content: end;
   }
 
   .header-bg {
     height: 60vw;
+  }
+}
+
+@media (min-width: 1024px) {
+  header {
+    all: unset;
+  }
+
+  header .content-wrapper {
+    margin: 40px;
+    display: grid;
+    grid-template-columns: min-content 1fr;
+  }
+
+  .my-name.phone.pc {
+    display: block; 
+  }
+
+  .my-name.tablet {
+    display: none;
+  }
+
+  .profile.beginning {
+    all: unset;
+    margin: 0px;
+    margin-left: 50px;
+    margin-top: 80px;
+    margin-right: 30px;
+    width: 200px;
+    transform: scale(2); 
+    z-index: 1; 
+  }
+
+  .profile.beginning img {
+    width: 100%;
+  }
+
+  .social-media img {
+    width: 40px;
+  }
+
+  .about {
+    all: unset;
+    padding: 0px 30px 30px 60px; 
+    height: min-content;
+    background-color: white;
+    box-shadow: 3px 0px 7px 0px rgb(40, 40, 40);
+    transform: translateY(30px) translateX(40px); 
+  }
+
+  .about-text {
+    font-size: 1em;
+  }
+
+  .header-bg {
+    height: 50vw; 
   }
 }
