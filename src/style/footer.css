@@ -49,3 +49,27 @@ footer {
   right: 0px;
   bottom: -0.8vw;
 }
+
+@media (min-width: 768px) {
+  footer > * {
+    margin: 0; 
+  }
+
+  footer {
+    padding: 20px; 
+    display: flex; 
+    gap: 20px; 
+  }
+
+  .img.profile.end {
+    width: clamp(400px, calc(133.333px + 34.722vw), 800px);
+  }
+
+  .img.profile.end img {
+    bottom: 0px; 
+  }
+
+  .img.profile.end a {
+    bottom: 0px; 
+  }
+}
